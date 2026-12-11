@@ -1,0 +1,17 @@
+{
+  "name": "vgc-ko-analyzer",
+  "version": "0.13.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "verify": "node verify.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "pinyin-pro": "^3.29.5"
+  }
+}
